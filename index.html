@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Laxula Brands Website">
+    <meta name="keywords" content="Brands, Clothes, Accessories, Bags, Watches">
+    <meta name="author" content="Amjaad, Amna, Khawla, Walaa, Ruqaya, Aisha">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>laxula brands</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- add java script functions -->
+    <script> 
+        alert("Hello and Welcome to Our Website!");
+    </script>
+   
+     <!-- Header Section -->
+     <header>
+        <h1>LUXULA</h1>
+        <p>Luxury in every detail</p>
+       
+    </header>
+    <!--to add the nav bar-->
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="men.html">MEN</a>
+        <a href="women.html">WOMEN</a>
+        <a href="contact.html">CONTACT</a>
+</nav>
+<br>
+<br>
+<br>
+<main>
+    <!-- add the welcome  -->
+    <h1>Welcome to Laxula Website </h1>
+    <!-- to add the home page images -->
+    <div class="gallery">
+ <img src="images/bags-stor.jpg" alt="bags-stor" class="image1" title="bags-stor"> 
+ <img src="images/bags-home.jpg" alt="3-bags" class="image2" title="3-bags">
+ <img  src="images/bags-store.jpg" alt="bags-store" class="image3" title="bags-store">
+    </div>
+<br>
+<br>
+<!--to add a bookmark-->
+<div class="promo">
+    <p>Discover Our<br> Bestsellers Now!</p>
+   <a href="#best" class="button-link">Go To Our Best Sellers</a> 
+</div>
+<br>
+<br>
+<br>
+<br>
+<!--to add the best sellers images-->
+<h1>Our Best Sellers</h1>
+<div class="Bestsellers" id="best">
+    
+    <div>
+        <img src="images/rose-gold-watch.webp" alt="rose-gold-watch" class="image6" title="Rose-Gold"
+        onmouseover="this.src='images/gold-watch-women.jpg'" onmouseout="this.src='images/rose-gold-watch.webp'">
+        <div class="description">
+   <p>
+    Anne Klein Watch<BR>(ROSE GOLD)
+    </p> 
+    <p>25 BD</p> 
+    </div> 
+</div>
+
+<div>
+    <img src="images/black-watch.jpg" alt="black bag" class="image6" title="black bag"
+    onmouseover="this.src='images/black-watch-women.jpg'" onmouseout="this.src='images/black-watch.jpg'">
+    <div class="description">
+     <p>
+         CHARLES & KEITH bag <BR> (BLACK)
+         </p> 
+     <p>26 BD</p> 
+     </div> 
+    </div>
+
+         <div>
+            <img src="images/blue-cap.webp" alt="blue cap" class="image8" title="blue cap"
+            onmouseover="this.src='images/blue-cap-men.webp'" onmouseout="this.src='images/blue-cap.webp'">
+            <div class="description">
+   <p>
+             HILFIGER CAP <BR>(Blue)
+             </p> 
+             <p>14 BD</p> 
+             </div> 
+            </div>
+
+                </div>
+</main>
+ <!--to add the footer-->
+ <footer>
+    <p> @LUXULA 2024</p>
+    <p id="demo"></p>
+
+<script>
+function displayDateTime() {
+  document.getElementById('demo').innerHTML = Date();
+}
+
+
+displayDateTime();
+
+setInterval(displayDateTime, 1000);
+</script>
+</footer>
+</body>
+</html>

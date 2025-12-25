@@ -1,0 +1,421 @@
+/* Change the size of the header and footer */
+*{ margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+    }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+/* to style the header nav bar and footer */
+header, nav, footer {
+    background-color: #f0f0f0;
+    padding: 15px;
+}
+/* to style the header */
+header{
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid#ddd;
+    background-color: #395144;
+    
+}
+/* to style the main titel for the header */
+header h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 3em;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #AA8B56;
+}
+/* to style the p header */
+header p{
+    font-family:  'Times New Roman', Times, serif;
+    font-size: 0.9em;
+    color: #F0EBCE;
+}
+nav{
+    text-align: center;
+        padding: 15px;
+        background-color: #F0EBCE;
+    }
+    /*TO STYLE THE NAV link text*/
+
+nav a {
+    text-decoration: none;
+   color:#395144;
+   padding: 20px;
+   transition: font-weight 0.3s, color 0.3s;
+   font-family: 'Times New Roman', Times, serif
+}
+/* to style the nav bar hover and active */
+nav a:hover {
+    font-size: large;
+    font-weight:bold;
+    color: #AA8B56;
+}
+/* to style the footer*/
+footer {
+background-color: #F0EBCE;
+}
+footer p{
+    text-align: center;
+}
+main h1{
+    font-weight: bolder;
+    font-size: 60px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #395144;
+    text-align: center;
+
+}
+/* products section , best sellers */
+.gallery{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+.gallery .image1{
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 3px solid #395144;
+}
+.gallery .image2{
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 3px solid #395144;
+}
+.gallery .image3{
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 3px solid#395144;
+}
+/* Promo section (the bookmark)*/
+.promo{
+    display: flex;
+    display: flex;
+    align-items: baseline; 
+    align-items: end;
+    gap: 10px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #F0EBCE;
+    border-radius: 20px;
+    font-size: 1.1em;
+    color:#395144;
+   
+    max-width: 400px;
+
+}
+
+.promo button{
+    background-color: #395144;
+    color:  #F0EBCE;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer ;
+    
+}
+.button-link{
+    background-color: #395144;
+    color:  #F0EBCE;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer ;
+}
+
+.promo p{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+color: #395144;
+}
+/* products section (bestseller)*/
+.products {
+    text-align: center;
+}
+.products .placeholder{
+    width: 100px;
+    height: 100px;
+    background-color: #e0e0e0;
+    margin-bottom: 5px;
+}
+.products p{
+    font-size: 0.9em;
+    color: #333;
+}
+
+/* to style the best seller  */
+.Bestsellers{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+text-align: center;
+font-weight: bold;}
+
+/*to style the contact form*/
+
+section{
+    margin: 3px;
+    padding:3px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    }
+.contact{
+    text-align: center;
+    min-height: 80vh;
+    padding: 5px;
+    background-color: #f8f6e8;
+}
+
+.container{
+    max-width: 300px;
+}
+
+
+
+
+
+.form-group{
+    margin-bottom: 20px;
+ }
+ input,textarea{
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+ }
+
+ input:focus,textarea:focus{
+    outline:none;
+    box-shadow: 8px 8px 10px 0px rgba(0, 0, 0, 0.5);
+
+ }
+ .main-form {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    height: 100vh;
+    background-color: #f9f9f9; 
+    padding: 20px;
+}
+.contact {
+    display: flex;
+    border: 3px solid #395144 ;
+    background-color: #f4f1f1; 
+    padding: 80px;
+    gap: 50px;
+    border-radius: 10px; 
+}
+
+
+.info-contact {
+    border-left: 2px solid #ccc; 
+    padding-left: 20px;
+}
+
+/*to style the input and the lables*/
+form input[type="text"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+/*to style the send button*/
+form button[type="submit"] {
+    padding: 10px 20px;
+    background-color: #395144;
+    color:  #F0EBCE;
+    border-radius: 5px;
+}
+/*to add a hover to the send button*/
+form button[type="submit"]:hover {
+    background-color:  #a99378;
+}
+/*to style the contact us section */
+.Contact-Info p,
+.Social-media a {
+    font-weight: bold;
+    font-size: larger;
+    margin-bottom: 40px;
+    color: #000000;
+}
+/* to style the instagram button and add hover  */
+button{
+    display: inline-block;
+    padding: 10px 30px;
+    background-color:#395144;
+    color: #F0EBCE;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+ }
+
+button:hover{
+    background-color: #a99378;
+ }
+
+/*to style the about page*/
+.featurd{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+text-align: center;
+font-weight: bold;
+}
+img{
+    width: 300px;
+    height: 160px;
+    object-fit: cover;
+}
+/* to style the about images */
+.featurd .image2{ 
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+.featurd .image3{ 
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+.featurd .image4{ 
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+/*to style the about caption text */
+figcaption{
+    font-weight: 600;
+    color: #395144;}
+    /* to style the who we are */
+.about-section{
+    text-align: center;
+    padding: 2em;
+    font-family: 'Times New Roman', Times, serif;
+}
+.stats{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1em;
+    margin-bottom: 2em;
+}
+.stat{
+    flex:  1 1 calc(25% - 1em);
+    min-width: 200px;
+    padding: 1em;
+    border: 1px solid #395144;
+    border-radius: 10px;
+    text-align: center;
+}
+.icon{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+/* to style the who we are text */
+.about-descripton h2{
+    color: #AA8B56;
+   font-size: 50px;
+}
+/* to style the pargraph */
+.about-descripton p{
+    color: #395144;
+    font-size: 25px;
+ }
+
+/* to style the men and women section */
+.product-1{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+text-align: center;
+font-weight: bold;
+}
+h3{
+    border: 20px solid #395144;
+    text-align: center;
+    background-color: #395144;
+    color: #F0EBCE;
+    font-family: 'Times New Roman', Times, serif;
+}
+.image6{
+    display: inline-block;
+    margin: 50px;
+    border: 3px solid #395144;
+    text-align: center;
+    border-radius: 3px;
+    padding: 5px;
+    transition: ease-in-out 1s;
+    width: 300px;
+    height: 450px;
+}
+.image7{
+    display: inline-block;
+    margin: 50px;
+    border: 3px solid #395144;
+    text-align: center;
+    border-radius: 3px;
+    padding: 5px;
+    transition: ease-in-out 1s;
+    width: 300px;
+    height: 450px;
+}
+.image8{
+    display: inline-block;
+    margin: 50px;
+    border: 3px solid #395144;
+    text-align: center;
+    border-radius: 3px;
+    padding: 5px;
+    transition: ease-in-out 1s;
+    width: 300px;
+    height: 450px;
+}
+.choose-form h4{
+    font-size: 30px;
+    margin-bottom: 20px;
+color: #a99378;
+   text-align: center;
+ }
+ .choose-form{
+    text-align: center;
+    color:#395144;
+ }
+ .description p{
+  
+    text-align: center;
+
+    color: #395144;
+    font-family: 'Times New Roman', Times, serif;
+}
+ 
+
+
+
+
+
+
+
